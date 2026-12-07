@@ -1,0 +1,27 @@
+# Gradle / Build
+.gradle/
+.kotlin/
+build/
+app/build/
+*/build/
+
+# Local SDK & machine config
+local.properties
+
+# Android Studio / IntelliJ
+/.idea/
+*.iml
+captures/
+.cxx/
+
+# Signing & Secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Artifacts & OS
+*.apk
+*.aab
+*.ap_
+.DS_Store
+Thumbs.db
